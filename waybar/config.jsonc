@@ -22,14 +22,9 @@
     "network",
     "bluetooth",
     "tray",
-    "power-profiles-daemon",
     "memory",
     "cpu",
-    "temperature",
-    "backlight",
-    "pulseaudio",
-    "battery",
-    "custom/power"
+    "pulseaudio"
   ],
   "niri/workspaces": {
     "on-click": "activate",
@@ -78,24 +73,6 @@
     "interval": 3,
     "spacing": 1,
     "on-click": "omarchy-launch-wifi"
-  },
-  "battery": {
-    "format": "{capacity}% {icon}",
-    "format-discharging": "{icon} {capacity}%",
-    "format-charging": "{icon} {capacity}%",
-    "format-plugged": "",
-    "format-icons": {
-      "charging": ["󰢜", "󰂆", "󰂇", "󰂈", "󰢝", "󰂉", "󰢞", "󰂊", "󰂋", "󰂅"],
-      "default": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"]
-    },
-    "format-full": "󰂅",
-    "tooltip-format-discharging": "{power:>1.0f}W↓ {capacity}%",
-    "tooltip-format-charging": "{power:>1.0f}W↑ {capacity}%",
-    "interval": 5,
-    "states": {
-      "warning": 20,
-      "critical": 10
-    }
   },
   "bluetooth": {
     "format": "",
