@@ -1,0 +1,8 @@
+@define-color foreground #EBE5D6;
+@define-color background #180D15;
+
+/* Optional: Define accent colors for module states (e.g., volume, battery, workspaces) */
+
+@define-color primary #8C1F1D;
+@define-color accent_glow #F7E1C7;
+@define-color utility_blue #5298C4;

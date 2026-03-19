@@ -108,15 +108,16 @@
     enable = true;
     extraConfig = "include ~/.config/kitty/kanagawabones.conf";
     settings = {
-      font_family = "FiraCode Nerd Font";
-      font_size = 15;
+      font_family = "Iosevka Nerd Font";
+      font_size = 16;
       bold_font = "auto";
       italic_font = "auto";
       bold_italic_font = "auto";
       cursor_shape = "block";
       url_color = "#0087bd";
       url_style = "dotted";
-      background_opacity = "0.9";
+      background_opacity = "0.8";
+      window_padding_width = "4";
     };
   };
 
